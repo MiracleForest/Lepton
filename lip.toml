@@ -5,7 +5,7 @@ version = "0.1.1"
 [info]
 name = "Lepton"
 description = "Small vanilla+ improvements for Minecraft Bedrock Edition, each one a module you can turn off"
-tags = ["game-mechanics", "utility", "vanilla-plus"]
+tags = ["game-mechanics", "utility", "vanilla-plus", "decoration"]
 logo = "https://raw.githubusercontent.com/MiracleForest/Lepton/main/docs/logo.png"
 
 # Lepton is compiled against one LeviLamina line at a time, so every supported line is a variant
